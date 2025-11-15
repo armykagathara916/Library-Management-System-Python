@@ -1,0 +1,14 @@
+[
+    {
+        "title": "Abc",
+        "author": "Army",
+        "copies": 10,
+        "available": 10
+    },
+    {
+        "title": "Abc",
+        "author": "Aaa",
+        "copies": 10,
+        "available": 10
+    }
+]
